@@ -1,8 +1,8 @@
 {
   "name": "homebridge-ir-patio-heater",
   "displayName": "IR Patio Heater (Tuya)",
-  "version": "1.4.0",
-  "description": "Remote-only patio heaters, driven through a Tuya (Smart Life) IR blaster, in HomeKit: an on/off tile, a power-level slider and an Out of Sync button.",
+  "version": "1.4.1",
+  "description": "Remote-only patio heaters in HomeKit through a Tuya (Smart Life) IR blaster: an on/off tile, a power-level slider and an Out of Sync button. Uses Tuya's cloud.",
   "author": "Manuel Zamfir",
   "license": "MIT",
   "homepage": "https://github.com/zmanuel1234/homebridge-ir-patio-heater#readme",
