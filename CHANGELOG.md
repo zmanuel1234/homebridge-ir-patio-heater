@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.4.1 - 2026-11-29
+
+No change to how the plugin works.
+
+- homebridge-lib 8.1.5.
+- Development only: nodemon uses minimatch 11, which fixes GHSA-g3hv-75wg-m249; the local test Homebridge (`npm run watch`) shows the plugin's own names; it no longer keeps the Homebridge UI's login file; three leftovers of Homebridge's plugin template are gone.
+
 ## 1.4.0 - 2026-11-28
 
 No change to how the plugin works: the same accessories, Tuya requests and log messages as 1.3.0.
